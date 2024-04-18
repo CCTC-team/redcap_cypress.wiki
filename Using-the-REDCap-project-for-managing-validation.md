@@ -16,7 +16,7 @@ Test scripts reside within the git repository for the project. Guidance for usin
               'tagLabelBorder': 'darkgrey'
        } } }%%
     gitGraph TB:
-        commit id: "59accbf9" tag: "v13"
+        commit id: "59accbf9" tag: "v11"
         commit id: "3e7d8431" tag: "v12"
         branch "v13 user A" order: 0
         branch "v13 user B" order: 2
@@ -33,5 +33,5 @@ Test scripts reside within the git repository for the project. Guidance for usin
         
         checkout main
         merge "v13 user B" id:"user B merge"
-        commit id: "5120277e" tag: "v11"
+        commit id: "5120277e" tag: "v13"
 ```
