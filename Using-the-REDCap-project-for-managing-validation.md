@@ -13,7 +13,7 @@ Test scripts reside within the git repository for the project. Guidance for usin
               'tagLabelColor': 'black',
               'tagLabelBackground': 'white',              
               'tagLabelFontSize': '12px',
-              'tagLabelBorder': 'white'
+              'tagLabelBorder': 'darkgrey'
        } } }%%
     gitGraph LR:
         commit id: "59accbf9" tag: "v11"
