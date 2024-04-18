@@ -10,9 +10,10 @@ Test scripts reside within the git repository for the project. Guidance for usin
     %%{init: { 'logLevel': 'debug', 'theme': 'dark', 
     'gitGraph': { 'parallelCommits': false, 'mainBranchOrder': 1 },
     'themeVariables': {
-              'tagLabelColor': 'black',
-              'tagLabelBackground': 'lightblue',              
-              'tagLabelFontSize': '14px'              
+              'tagLabelColor': 'white',
+              'tagLabelBackground': 'black',              
+              'tagLabelFontSize': '14px',
+              'tagLabelBorder': 'white'
        } } }%%
     gitGraph LR:
         commit id: "59accbf9" tag: "v11"
