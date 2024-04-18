@@ -9,4 +9,4 @@ Test scripts reside within the git repository for the project. Guidance for usin
 
 ![branching diagram](https://miro.medium.com/v2/resize:fit:828/format:webp/1*fqQ1EB6uzCRCwi8OxVVpEA.png)
 
-[https://tilburgsciencehub.com/topics/automation/version-control/advanced-git/images/feature-branching.png](git branch example)
+![https://tilburgsciencehub.com/topics/automation/version-control/advanced-git/images/feature-branching.png](git branch example)
