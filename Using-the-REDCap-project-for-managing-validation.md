@@ -7,7 +7,7 @@ Test scripts reside within the git repository for the project. Guidance for usin
 
 
 ```mermaid
-    %%{init: { 'logLevel': 'debug', 'theme': 'default' , 'themeVariables': {
+    %%{init: { 'logLevel': 'debug', 'theme': 'dark' , 'themeVariables': {
               'tagLabelColor': 'black',
               'tagLabelBackground': 'lavender',              
               'tagLabelFontSize': '14px'
