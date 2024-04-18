@@ -11,7 +11,7 @@ Test scripts reside within the git repository for the project. Guidance for usin
     'gitGraph': { 'parallelCommits': false, 'mainBranchOrder': 1 },
     'themeVariables': {
               'tagLabelColor': 'white',
-              'tagLabelBackground': 'black',              
+              'tagLabelBackground': 'transparent',              
               'tagLabelFontSize': '14px',
               'tagLabelBorder': 'white'
        } } }%%
