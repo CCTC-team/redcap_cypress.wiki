@@ -12,7 +12,7 @@ Test scripts reside within the git repository for the project. Guidance for usin
     'themeVariables': {
               'tagLabelColor': 'black',
               'tagLabelBackground': 'white',              
-              'tagLabelFontSize': '14px',
+              'tagLabelFontSize': '12px',
               'tagLabelBorder': 'white'
        } } }%%
     gitGraph LR:
