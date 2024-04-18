@@ -14,3 +14,13 @@ graph TD;
     B-->D;
     C-->D;
 ```
+
+```mermaid
+gitGraph
+   commit
+   commit
+   branch develop
+   commit
+   commit
+   commit
+```
