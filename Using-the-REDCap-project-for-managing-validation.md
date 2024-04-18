@@ -7,16 +7,18 @@ Test scripts reside within the git repository for the project. Guidance for usin
 
 
 ```mermaid
-    %%{init: { 'logLevel': 'debug', 'theme': 'dark' , 'themeVariables': {
+    %%{init: { 'logLevel': 'debug', 'theme': 'dark', 
+    'gitGraph': { 'parallelCommits': false, 'mainBranchOrder': 1 },
+    'themeVariables': {
               'tagLabelColor': 'black',
-              'tagLabelBackground': 'lavender',              
-              'tagLabelFontSize': '14px'
+              'tagLabelBackground': 'lightblue',              
+              'tagLabelFontSize': '14px'              
        } } }%%
-    gitGraph
+    gitGraph LR:
         commit id: "59accbf9" tag: "v11"
         commit id: "3e7d8431" tag: "v12"
-        branch "v13 user A"
-        branch "v13 user B"
+        branch "v13 user A" order: 0
+        branch "v13 user B" order: 2
         commit id:"new feature A"
         commit id:"fix feature B"
         checkout main
