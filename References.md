@@ -2,7 +2,7 @@ Some useful links below.
 
 [About github and git](https://docs.github.com/en/get-started/start-your-journey/about-github-and-git#about-git)
 
-[Git stater](https://git-scm.com/)
+[All about git](https://git-scm.com/)
 
 [Markdown guidance](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
