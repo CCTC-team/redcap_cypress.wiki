@@ -9,7 +9,7 @@ The REDCap project board (CCTC-team/projects/REDCap) manages everything related 
 | To do  | This item hasn't started  |
 | Scripting in progress  | The test script is actively being developed  |
 | Pre review  | The test script is being reviewed prior to being executed  |
-| Test pass  | The test script is written and the test(s) pass(es), or the test(s) partly pass(es) and there are details of why an exception should be permitted  |
+| Tests pass  | The test script is written and the test(s) pass(es), or the test(s) partly pass(es) and there are details of why an exception should be permitted  |
 | Post review  | The test script is under review by someone other than the test author. The checklist items must be reviewed before moving to finalisation  |
 | Reviewed and complete  | The test script has been reviewed and all check list items are complete. Any exceptions are clearly documented  |
 
