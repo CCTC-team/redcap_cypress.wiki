@@ -263,6 +263,8 @@ sequenceDiagram
 
     aS-->>uM: checking and reporting complete
     deactivate aS
+    
+    uM-->>g: tag new version v13
 
     Note over uM: safely store report - DONE   
         
