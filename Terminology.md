@@ -32,7 +32,7 @@ each feature has related functional spec(s). The functional spec provides specif
 
 **Given** I am an admin user logged into REDCap
 
-**When** I delete a user
+**When** I delete user "User A"
 
 **Then** I should see a success message "User A has been deleted" and the user should be removed from the user list
 
