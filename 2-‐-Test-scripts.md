@@ -54,7 +54,7 @@ Feature: Data Import - Data Collection and Storage
 This uses the following template;
 
 ```
-Feature: 
+Feature: ...
 
     As a REDCap end user, I want to see that:
     The below user requirements are met
