@@ -3,9 +3,11 @@ The content of this wiki assumes a working knowledge of git and github.
 Clarification of terms used within the wiki are given below.
 
 _feature_ 
+
 a feature is a subdivision within a larger software package that performs a certain function 
 
 _board or project board_
+
 in this document, 'the board' refers to the project board (CCTC-team/Projects/REDCap) within this github project.
 
 _card or project card_
