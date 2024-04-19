@@ -6,7 +6,7 @@ This example will demonstrate the process of taking the latest validated version
 
 ***
 
-There are different ways of working with a git repository. For the purposes of validation, the strategy being employed can be represented graphically as below;
+There are different ways of working with a git repository. For the purposes of validation, the strategy being employed can be represented graphically;
 
 ```mermaid
     %%{init: { 'logLevel': 'debug', 'theme': 'dark', 
