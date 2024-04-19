@@ -38,7 +38,6 @@ sequenceDiagram
     uB-->>+pr: move card
     deactivate uB
 
-    create actor uR as user R
-    ur-->>+pr: move card
     
 ```
+
