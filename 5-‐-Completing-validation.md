@@ -13,6 +13,6 @@ The final report will include all relevant information about the validation proc
 
 ## Managing git
 
-The git repository should now contain all the test scripts in a passing state. Any branches used for revising the scripts should be merged into main. The development branches can be retained or removed as desired. 
+The git repository should now contain all the test scripts in a passing state. Any branches used for revising the scripts should have been merged into main already. The development branches can be retained or removed as desired. 
 
 The main branch should be tagged with the new version - in this example, it should be tagged as v14. This provides a permanent pointer to the state of the feature test scripts at the time when the validation was completed. 
