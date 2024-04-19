@@ -1,5 +1,7 @@
 ### Project board
 
+***
+
 The REDCap project board (CCTC-team/projects/REDCap) manages everything related to the development of feature tests. It contains the following buckets;
 
 | name  | description   |
@@ -17,6 +19,8 @@ Features are represented by project cards. A card will reside in only one of the
 
 ### Project card
 
+***
+
 Each card represents a feature. A card is created as an Issue within its appropriate repository.
 
 A card contains the following parts;
@@ -25,7 +29,7 @@ A card contains the following parts;
 - free text content - in markdown and contains information about the feature. In particular, the feature link should reference the related feature file within the repo. Pre and post review check boxes should only be completed when the card is in the related bucket e.g.
 
 ```
-Feature link: [https://github.com/CCTC-team/redcap_cypress/blob/main/cypress/features/core/data/import.feature](https://github.com/CCTC-team/redcap_cypress/blob/main/cypress/features/core/data/import.feature)
+Feature link: https://github.com/CCTC-team/redcap_cypress/blob/main/cypress/features/core/data/import.feature
 
 Brief description: The importing feature is used for x y and z
 
