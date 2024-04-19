@@ -46,7 +46,7 @@ The git tags are shown for the main version commits i.e. v11, v12 and v13. Tags 
 
 The 'main' branch in pink is exactly as the name suggests - i.e. the main, most important branch, and for our purposes represents the latest validated version of REDCap. The light grey and green branches ('v13 user A' and 'v13 user B' respectively) are branches that are used for developing the features.
 
-### The process
+## The process
 
 ***
 
@@ -71,7 +71,7 @@ The git graph shows the following state;
 1. v12 is the current live version - this has also been validated
 1. v13 is the target new version
 
-## Undertaking the process
+### Undertaking the process
 
 In order to update REDCap to a new version from the current validated version (v12) to the target version (v13), the process is as follows;
 
@@ -134,7 +134,7 @@ User M is responsible for ensuring that all code changes are committed and merge
 
 Once all feature writers have completed their tasks, all removed features have had their cards deleted and all unchanged features have their cards moved back to the `Reviewed and complete` bucket, the validation is considered complete.
 
-## Reporting the outcome
+### Reporting the outcome
 
 ***
 
