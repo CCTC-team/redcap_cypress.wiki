@@ -183,7 +183,7 @@ sequenceDiagram
     uB-->>+com: move unchanged feature cards
     activate uB
     
-    uB-->>+gA: create new branch v13_B    
+    uB-->>+g: create new branch v13_B    
     uB-->>+sip: pick feature to work on, check card, move card
     
     alt is new feature
