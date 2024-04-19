@@ -130,17 +130,3 @@ User M is responsible for ensuring that all code changes are committed and merge
 
 Once all feature writers have completed their tasks, all removed features have had their cards deleted and all unchanged features have their cards moved back to the `Reviewed and complete` bucket, the validation is considered complete.
 
-### Reporting the outcome
-
-***
-
-User M is then responsible for producing the appropriate documentation. This is automated - check the /CCTC-team/gh-val repository for details of how to do this. The automated process will make the following checks and report accordingly;
-
-- check urls in the project cards point to the main branch
-- make sure that the main branch is up-to-date
-- check that all the checkboxes within the project cards are ticked as complete
-- make a check that the person undertaking reviews is not the same as the person who is the assignee
-    
-If the automated checks are not used, User M should undertake them manually.
-
-The final report will include all relevant information about the validation process undertaken and should be retained as evidence for future audit and inspection.
