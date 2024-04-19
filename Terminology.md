@@ -26,9 +26,9 @@ _functional spec_
 
 each feature has related functional spec(s). The functional spec provides specific, demonstable steps that the feature should perform and provides sufficient detail for an actor (either human or machine) to follow these steps and assess the given output. The functional spec follows a Behaviour testing approach. A scenario provides a initial state, and series of steps to follow, and finally an expected outcome. A simple example is given below;
 
-**Given** I am an admin user logged into REDCap
-**When** I delete a user
-**Then** I should see a success message and the user should be removed from the user list
+> **Given** I am an admin user logged into REDCap
+> **When** I delete a user
+> **Then** I should see a success message and the user should be removed from the user list
 
 _test script_ 
 
