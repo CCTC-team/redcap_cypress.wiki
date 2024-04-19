@@ -130,6 +130,8 @@ User M is responsible for ensuring that all code changes are committed and merge
 
 Once all feature writers have completed their tasks, all removed features have had their cards deleted and all unchanged features have their cards moved back to the `Reviewed and complete` bucket, the validation is considered complete.
 
+### Sequence diagram of process
+
 ```mermaid
 sequenceDiagram    
           
