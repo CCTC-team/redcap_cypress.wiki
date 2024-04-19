@@ -2,6 +2,12 @@
 
 This example will demonstrate the process of taking the latest validated version (v12) to the target version v13. It includes updating the test scripts and managing the project board and shows how new features are added and existing features are revised in git. It does not contain detailed information about how to use git. Refer to the References section for further information.
 
+### git branching strategy
+
+***
+
+There are different ways of working with a git repository. For the purposes of validation, the strategy being employed can be represented graphically as below;
+
 ```mermaid
     %%{init: { 'logLevel': 'debug', 'theme': 'dark', 
     'gitGraph': { 'parallelCommits': false, 'mainBranchOrder': 1 },
@@ -123,13 +129,6 @@ In order to update REDCap to a new version from the current validated version (v
 User M is responsible for ensuring that all code changes are committed and merged to the main branch. 
 
 Once all feature writers have completed their tasks, all removed features have had their cards deleted and all unchanged features have their cards moved back to the `Reviewed and complete` bucket, the validation is considered complete.
-
-### git branching strategy
-
-***
-
-There are different ways of working with a git repository. For the purposes of validation, the strategy being employed can be represented graphically as below;
-
 
 ```mermaid
 sequenceDiagram    
