@@ -19,7 +19,7 @@ Users can be both feature writers and reviewers. However reviewers cannot review
 
 #### Current state
 
-The git graph shows the following state;
+The [git graph](https://github.com/CCTC-team/redcap_cypress/wiki/4.1-%E2%80%90-git-branching-strategy) shows the following state;
 
 1. v11 has been worked on in the past and has been validated
 1. v12 is the current live version - this has also been validated
