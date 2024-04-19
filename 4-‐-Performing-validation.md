@@ -1,7 +1,5 @@
 ## Overview
 
-***
-
 This example will demonstrate the process of taking the latest validated version (v12) to the target version v13. It includes updating the test scripts and managing the project board and shows how new features are added and existing features are revised in git. It does not contain detailed information about how to use git. Refer to the References section for further information.
 
 ### git branching strategy
@@ -47,8 +45,6 @@ The git tags are shown for the main version commits i.e. v11, v12 and v13. Tags 
 The 'main' branch in pink is exactly as the name suggests - i.e. the main, most important branch, and for our purposes represents the latest validated version of REDCap. The light grey and green branches ('v13 user A' and 'v13 user B' respectively) are branches that are used for developing the features.
 
 ## The process
-
-***
 
 The following explains the process for managing the test script updates and the board. 
 
