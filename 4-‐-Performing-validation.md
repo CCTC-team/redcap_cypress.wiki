@@ -130,25 +130,30 @@ Once all feature writers have completed their tasks, all removed features have h
 
 There are different ways of working with a git repository. For the purposes of validation, the strategy being employed can be represented graphically as below;
 
+
 ```mermaid
 sequenceDiagram    
-    
+          
     actor uM as User M        
     Note over uM: initiate new target v13
 
     create participant aS as Automated script
     uM-->>+aS: invoke set up script
-    aS-->>uM: set up complete
+    aS-->>+uM: set up complete
     deactivate aS
     
+    create participant bin as Remove
+    uM-->>+bin: delete redundant features and cards
+
     create participant com as Reviewed and complete    
     uM-->>+com: move unchanged feature cards
     Note over com: project bucket
-    
-    
+        
     create actor uA as user A    
-    
+        
     uM-->>+uA: notify user A work can begin
+    deactivate uM
+
     uA-->>+com: move unchanged feature cards
     
     create participant g as git
@@ -158,18 +163,19 @@ sequenceDiagram
     
     uA-->>+sip: pick feature to work on, check card, move card
     create participant f as Feature  
+    activate f
 
     rect rgba(148, 219, 240, .5)
         alt is new feature
             rect rgba(240, 220, 148, .5)
                 loop create card, create feature until satisfied
-                    uA-->+f: card added, feature complete
+                    uA->>+f: card added, feature complete
                 end
             end
         else is changed feature
             rect rgba(240, 220, 148, .5)
                 loop edit feature until satisfied
-                    uA-->+f: feature complete
+                    uA->>+f: feature complete
                 end
             end
         end    
@@ -192,13 +198,13 @@ sequenceDiagram
         alt is new feature
             rect rgba(240, 220, 148, .5)
                 loop create card, create feature until satisfied
-                    uB->+f: card added, feature complete
+                    uB->>+f: card added, feature complete
                 end
             end
         else is changed feature
             rect rgba(240, 220, 148, .5)
                 loop edit feature until satisfied
-                    uB->+f: feature complete
+                    uB->>+f: feature complete
                 end
             end
         end        
@@ -212,6 +218,7 @@ sequenceDiagram
     pr-->>+uR: undertake pre review
 
     create participant tp as Tests pass
+    Note over tp: project bucket
     
     rect rgba(148, 219, 240, .5)
         alt pre review success - happy path    
