@@ -130,3 +130,121 @@ User M is responsible for ensuring that all code changes are committed and merge
 
 Once all feature writers have completed their tasks, all removed features have had their cards deleted and all unchanged features have their cards moved back to the `Reviewed and complete` bucket, the validation is considered complete.
 
+### Sequence diagram of process
+
+
+```mermaid
+sequenceDiagram    
+    
+    box manager
+    actor uM as User M
+    end
+        
+    Note over uM: initiate new target v13
+
+    create participant aS as Automated script
+    uM-->>+aS: invoke set up script
+    aS-->>uM: set up complete
+    deactivate aS
+    
+    create participant com as Reviewed and complete    
+    uM-->>+com: move unchanged feature cards
+    Note over com: project bucket
+    
+    create actor uA as user A    
+    uM-->>+uA: notify user A work can begin
+    uA-->>+com: move unchanged feature cards
+    
+    create participant g as git
+    uA-->>+g: create new branch v13_A    
+    create participant sip as Scripting in Progress
+    Note over sip: project bucket
+    
+    uA-->>+sip: pick feature to work on, check card, move card
+    create participant f as Feature  
+
+    alt is new feature
+        loop create card, create feature until satisfied
+            uA-->+f: card added, feature complete
+        end
+    else is changed feature
+        loop edit feature until satisfied
+            uA-->+f: feature complete
+        end
+    end    
+
+    create participant pr as Pre review
+    Note over pr: project bucket
+    uA-->>+pr: move card
+    deactivate uA
+
+    create actor uB as user B
+    uM-->>+uB: notify user B work can begin    
+    uB-->>+com: move unchanged feature cards
+    activate uB
+    
+    uB-->>+gA: create new branch v13_B    
+    uB-->>+sip: pick feature to work on, check card, move card
+    
+    alt is new feature
+        loop create card, create feature until satisfied
+            uB->+f: card added, feature complete
+        end
+    else is changed feature
+        loop edit feature until satisfied
+            uB->+f: feature complete
+        end
+    end
+    
+    uB-->>+pr: move card
+    deactivate uB
+
+    create actor uR as user R
+    activate uR
+    pr-->>+uR: undertake pre review
+
+    create participant tp as Tests pass
+    
+    alt pre review success - happy path    
+        uR->>+tp: move card, feature complete        
+    else pre review failed - failed path    
+        uR->>+sip: move card, feature failed, repeat process        
+    end
+
+    create participant postr as Post review
+    tp-->>+postr: move card, tests pass
+    Note over postr: project bucket
+
+    deactivate uR
+
+    activate uM
+    uM-->>postr: review feature and card for post review
+    
+    alt post review success    
+        create participant rc as Reviewed and complete
+        Note over rc: project bucket
+        postr->>+rc: move card, SUCCESS    
+    else post review failed    
+        alt test script failed
+            postr->>+sip: script failed, repeat process
+        else other issue
+            postr->>+pr: move card, card issue, repeat process        
+        end
+    end
+    
+    uM-->>+uA: confirm completion of features 
+    uM-->>+uB: confirm completion of features 
+
+    Note over uA: ensure committed and pushed branch
+    Note over uB: ensure committed and pushed branch
+
+    uM-->>g: merge user A and user B branches into main
+    
+    uM-->>aS: invoke checking and reporting script
+    aS-->>uM: checking and reporting complete
+
+    Note over uM: safely store report - DONE
+
+    deactivate uM
+        
+```
