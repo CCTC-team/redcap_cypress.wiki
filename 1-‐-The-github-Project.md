@@ -2,7 +2,7 @@
 
 ***
 
-The REDCap project board (CCTC-team/projects/REDCap) manages everything related to the development of feature tests. It contains the following buckets;
+The REDCap project board (CCTC-team/projects/REDCap) manages everything related to the development of feature tests. It contains the following buckets:
 
 | name  | description   |
 |---|---|
