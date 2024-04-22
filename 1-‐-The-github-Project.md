@@ -13,7 +13,7 @@ The REDCap project board (CCTC-team/projects/REDCap) manages everything related 
 | Post review  | The test script is under review by someone other than the test author. The checklist items must be reviewed before moving to finalisation  |
 | Reviewed and complete  | The test script has been reviewed and all check list items are complete. Any exceptions are clearly documented  |
 
-As features progress, they transition across the board. In the above table, they transition downwards from an initial 'To do' state to the final 'Reviewed and complete' state.
+As features progress they transition across the board. In the above table, they transition downwards from an initial 'To do' state to the final 'Reviewed and complete' state.
 
 Features are represented by project cards. A card will reside in only one bucket at any one time. The bucket represents the current state of the feature represented by the card.
 
