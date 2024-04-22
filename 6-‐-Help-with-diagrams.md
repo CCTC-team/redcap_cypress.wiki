@@ -15,4 +15,4 @@ The sequence diagram is large and is difficult to read. To create a better, more
 
 1. use `git pull` to make sure you have the latest version
 1. run `mmdc -i sequencediagram.md -o output.svg -t default -b transparent` to make a local svg version of the diagram.
-1. open the output.svg file with a browser and zoom in an out as required
+1. open the generated output.svg file with a browser and zoom in an out as required
