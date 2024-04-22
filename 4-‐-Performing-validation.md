@@ -79,7 +79,7 @@ In order to update REDCap from the current validated version (v12) to the new ta
     - move the project card back across the board to the appropriate bucket - if a test script is failing it is moved to `Scripting in progress`. If there is another issue with the card that does not require a change to the test script, it is moved to `Pre review`
     - the assigned user should then address the comments and the card restarts its progress across the board
 1. Once cards have successfully passed post review, they can be moved into the `Reviewed and complete` bucket. User M will:
-    - Liaise with the feature writer to ensure the branch on which the feature has been developed is checked in. If the branch is considered complete, User M will request the feature writer make a pull request to the main branch if not already done. For best practices for working with git refer to [git best practice](https://github.com/CCTC-team/redcap_cypress/wiki/4.1-%E2%80%90-git-strategy#git-best-practices)
+    - Liaise with the feature writer to ensure the branch on which the feature has been developed is checked in. If the branch is considered complete, User M will request the feature writer make a pull request to the main branch if not already done. For best practices for working with git refer to [git best practices](https://github.com/CCTC-team/redcap_cypress/wiki/4.1-%E2%80%90-git-strategy#git-best-practices)
     - Review the pull request for the user's branch in order to merge the content into the main branch
     - Close the issue. The issue will then remain closed until the next version of REDCap is being validated, at which point it will be reopened as described in this process
      
