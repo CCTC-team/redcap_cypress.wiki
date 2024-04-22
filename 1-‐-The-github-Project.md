@@ -2,7 +2,7 @@
 
 ***
 
-The REDCap project board (CCTC-team/projects/REDCap) manages everything related to the development of feature tests. It contains the following buckets;
+The REDCap project board (CCTC-team/projects/REDCap) manages everything related to the development of feature tests. It contains the following buckets:
 
 | name  | description   |
 |---|---|
@@ -23,7 +23,7 @@ Features are represented by project cards. A card will reside in only one bucket
 
 Each card represents a feature. A card is created as an Issue within its appropriate repository. For REDCap, this is the same repository as this wiki i.e. CCTC-team/redcap_cypress.
 
-A card contains the following parts;
+A card contains the following parts:
 
 - a title - this is the name of the feature
 - free text content - in markdown and contains information about the feature. In particular, the feature link should reference the related feature file within the repo. Pre and post review check boxes should only be completed when the card is in the related bucket e.g.
