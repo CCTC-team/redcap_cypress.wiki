@@ -40,13 +40,13 @@ In order to update REDCap to a new version from the current validated version (v
 1. user A creates a branch from the main branch called 'v13 user A' (note that branch names can be anything but must follow a convention). Creating a branch from the last main version will include all the feature scripts from the previously completed v12 testing
 1. at the same time, user B creates a branch called 'v13 user B' in the same way User A did. As many branches as needed can be created
 1. users will act depending on the review status of the card;
-    1. _where an existing feature has been changed_, each user will;
+    1. _where an existing feature has been changed_, each user will:
         - review the labels for the card ensuring they are correct and include the latest version label
         - review the pre and post review checkboxes to ensure they are reset to blank
         - update the board, moving their assigned card to the `Scripting in progress` bucket
         - make any necessary updates to the test script
         - once changes are complete and the developer is satisfied that they have fulfilled the feature requirements with a passing test, they will move the card to the `Pre review` bucket
-    1. _where a new feature has been identified_, each user will;
+    1. _where a new feature has been identified_, each user will:
         - create a new card from the appropriate issue template
         - create a new test script in the appropriate location using the template from above
         - add the necessary labels i.e. a version label and include themselves as assignee
@@ -67,7 +67,7 @@ In order to update REDCap to a new version from the current validated version (v
         - the assigned user should then respond appropriately. The discussion and changes to code continue until the user and reviewer are satisfied, at which point the card is moved to the `Pre review` bucket and User R follows the usual review process, but this time the card will follow the happy path
         - good management practices of test scripts should be followed. For example, it would be good practice to commit changes regularly. Any local, working changes can only be seen by others once the changes are committed and pushed.
 1. To progress validation, project cards should be moved to the `Post review` bucket. This can be performed by anyone involved in the validation project
-1. User M, the validation manager, will review all cards in the `Post review` bucket. They will make a final review of the content of the feature. For each card they will;
+1. User M, the validation manager, will review all cards in the `Post review` bucket. They will make a final review of the content of the feature. For each card they will:
     - respond to the post review checkboxes accordingly and check any further details. In the event of an exception being recorded, they will satisfy themselves that is acceptable and that it has been sufficiently well documented
     - check the project card labels are correct
     - review any discussions and comments to ensure they are adequately resolved
@@ -79,7 +79,7 @@ In order to update REDCap to a new version from the current validated version (v
     - raise a comment on the project card with the relevant information
     - move the project card back across the board to the appropriate bucket - if a test script is failing it is moved to `Scripting in progress`. If there is another issue with the card that does not require a change to the test script, it is moved to `Pre review`
     - the assigned user should then address the comments and the card restarts its progress across the board
-1. Once cards have successfully passed post review, they can be moved into the `Reviewed and complete` bucket. User M will
+1. Once cards have successfully passed post review, they can be moved into the `Reviewed and complete` bucket. User M will:
     - Liaise with the feature writer to ensure the branch on which the feature has been developed is checked in
     - Merge the feature branch into the main branch
     - Close the issue. The issue will then remain closed until the next version of REDCap is being validated, at which point it will be reopened as described in this process
