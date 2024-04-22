@@ -50,7 +50,6 @@ In order to update REDCap from the current validated version (v12) to the new ta
         - create a new card from the appropriate issue template
         - create a new test script in the appropriate location using the template from above
         - add the necessary labels i.e. a version label and include themselves as assignee
-        - create the appropriate test script in the appropriate location
         - update the project card details by including the url to the new feature using `Feature link:` (note: at this point, the url will include the users branch and not main. The initial empty feature may need to be checked in to acquire the url although it is easy to work it out without doing this) and provide a `Brief description`
         - new cards should automatically be placed in the `To do` bucket
         - once work on the new feature begins, move the card to the `Scripting in progress` bucket
