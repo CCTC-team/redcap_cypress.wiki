@@ -15,4 +15,5 @@ The final report will include all relevant information about the validation proc
 
 The git repository should now contain all the test scripts in a passing state. Any branches used for revising the scripts should have been merged into main already. The development branches can be retained or removed as desired. 
 
-The main branch should be tagged with the new version - in this example, it should be tagged as v14. This provides a permanent pointer to the state of the feature test scripts at the time when the validation was completed. 
+The main branch should be tagged with the new version - in this example, it should be tagged as v13. 
+User M is then responsible for creating an annotated tag of the version. See [git tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging). The given tag should follow the appropriate naming convention e.g. v13 in this example. The actual tag used may differ i.e. it should mimic the version of the REDCap being validated. An appropriate message should be included. This provides a permanent pointer to the state of the feature test scripts at the time when the validation was completed. 
