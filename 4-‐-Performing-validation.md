@@ -55,7 +55,7 @@ In order to update REDCap to a new version from the current validated version (v
         - new cards should automatically be placed in the `To do` bucket
         - once work on the new feature begins, move the card to the `Scripting in progress` bucket
         - once changes are complete and the developer is satisfied they have fulfilled the feature requirements, they will move the card to the `Pre review` bucket
-1. User R will review scripts in the `Pre review` bucket. In order for a reviewer to gain access to scripts, the feature writer will need to commit and push their changes to the appropriate branch. The reviewer should make their own decisions on the level of review they perform. Test scripts need to addressed on a case-by-case basis. A feature review will result in a happy or failed path;
+1. User R will review scripts in the `Pre review` bucket. In order for a reviewer to gain access to scripts, the feature writer will need to commit and push their changes to the appropriate branch. The reviewer should make their own decisions on the level of review they perform. Test scripts need to addressed on a case-by-case basis. A feature review will result in a happy or failed path:
     - _happy path_ - if User R is satisfied (based on the criteria defined in the Pre review part of the card), User R will 
         - update the Pre review checkboxes and run the test script 
         - assuming the script passes, the card is moved to the `Tests pass` bucket 
