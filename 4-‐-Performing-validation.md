@@ -8,7 +8,7 @@ The following explains the process for managing the test script updates and the 
 
 #### Actors 
 
-In this example, there are 4 actors;
+In this example, there are 4 actors:
 
 - User A - a feature writer - will work on features X, Y and Z
 - User B - another feature writer - will work on features A and B
@@ -27,7 +27,7 @@ The [git graph](https://github.com/CCTC-team/redcap_cypress/wiki/4.1-%E2%80%90-g
 
 ### Undertaking the process
 
-In order to update REDCap to a new version from the current validated version (v12) to the target version (v13), the process is as follows;
+In order to update REDCap to a new version from the current validated version (v12) to the target version (v13), the process is as follows:
 
 1. User M updates the board to set the project cards to an initial state for the new version. This will run via a script and will:
     - reopen every project card (issue) 
@@ -75,7 +75,7 @@ In order to update REDCap to a new version from the current validated version (v
     
     At this point, it is expected that each project card is complete and correct, and that the test script is passing.    
 
-    _In the event of a 'failure' in the above process_, User M will;
+    _In the event of a 'failure' in the above process_, User M will:
     - raise a comment on the project card with the relevant information
     - move the project card back across the board to the appropriate bucket - if a test script is failing it is moved to `Scripting in progress`. If there is another issue with the card that does not require a change to the test script, it is moved to `Pre review`
     - the assigned user should then address the comments and the card restarts its progress across the board
