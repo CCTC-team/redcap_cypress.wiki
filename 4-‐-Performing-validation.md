@@ -88,6 +88,4 @@ User M is responsible for ensuring that all code changes are committed and merge
 
 Once all feature writers have completed their tasks, all removed features have had their cards deleted and all unchanged features have their cards moved back to the `Reviewed and complete` bucket, the validation is considered complete.
 
-User M is then responsible for creating an annotated tag of the version. See [git tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging). The given tag should follow the appropriate naming convention e.g. v13 in this example. The actual tag used may differ i.e. it should mimic the version of the REDCap being validated. An appropriate message should be included.
-
 See the [sequence diagram](https://github.com/CCTC-team/redcap_cypress/wiki/4.2-%E2%80%90-Sequence-diagram-of-process) of the above process
