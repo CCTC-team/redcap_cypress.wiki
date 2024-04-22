@@ -51,7 +51,7 @@ Feature: Data Import - Data Collection and Storage
     ...
 ```
 
-This uses the following template;
+This uses the following template:
 
 ```
 Feature: ...
