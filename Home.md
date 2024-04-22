@@ -6,7 +6,7 @@ This wiki provides background information and overview of the processes to follo
 
 In order to meet the regulatory requirements of Validation and Verification of a software product for use with regulated trials (e.g. CTIMPs), it is imperative that the process is transparent to audit and potential inspections. 
 
-There should be evidence of decisions made and processes followed, and all information related to the project should be retained as evidence. Updates and changes should be attributable to an individual and timestamped. This evidence should include; 
+There should be evidence of decisions made and processes followed, and all information related to the project should be retained as evidence. Updates and changes should be attributable to an individual and timestamped. This evidence should include:
 
 - a history of the creation of testing scripts - e.g. a delta of different versions of code scripts or manual scripts with details of who made changes and when. The script changes are held in a git repository and therefore benefit from the many advantages associated with managing code via git
 - a responsible assignee
