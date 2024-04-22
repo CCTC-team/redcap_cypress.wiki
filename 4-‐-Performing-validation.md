@@ -88,3 +88,7 @@ User M is responsible for ensuring that all code changes are committed and merge
 Once all feature writers have completed their tasks and the revised feature cards are in the `Reviewed and complete` bucket, all removed features have had their cards deleted and all unchanged features have their cards moved back to the `Reviewed and complete` bucket, the validation is considered complete.
 
 See the [sequence diagram](https://github.com/CCTC-team/redcap_cypress/wiki/4.2-%E2%80%90-Sequence-diagram-of-process) of the above process
+
+### Syncing with source repository
+
+TODO: Mintoo look into this. Basically we need a process to follow when Adam's original repo updates. There needs to a be a review of the changes and any changes to the feature that could invalidate our tests (or any changes at all??) means we would need to rerun the tests i.e. move the card(s) back to the pre review stage
