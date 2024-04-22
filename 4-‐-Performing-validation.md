@@ -39,7 +39,7 @@ In order to update REDCap to a new version from the current validated version (v
 1. changed or new features will be picked up by the respective user - either on a card by card basis, at which point they will add themselves as an assignee, or centrally where cards will be apportioned in advance and cards given the appropriate assignee
 1. user A creates a branch from the main branch called 'v13 user A' (note that branch names can be anything but must follow a convention). Creating a branch from the last main version will include all the feature scripts from the previously completed v12 testing
 1. at the same time, user B creates a branch called 'v13 user B' in the same way User A did. As many branches as needed can be created
-1. users will act depending on the review status of the card;
+1. users will act depending on the review status of the card:
     1. _where an existing feature has been changed_, each user will:
         - review the labels for the card ensuring they are correct and include the latest version label
         - review the pre and post review checkboxes to ensure they are reset to blank
