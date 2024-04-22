@@ -15,3 +15,7 @@ Some useful links below.
 [Mermaid - git graph](https://mermaid.js.org/syntax/gitgraph.html)
 
 [Mermaid - sequence diagram](https://mermaid.js.org/syntax/sequenceDiagram.html)
+
+[Gherkin syntax](https://cucumber.io/docs/gherkin/reference/)
+
+[Cucumber testing](https://cucumber.io/docs/installation/javascript/)
