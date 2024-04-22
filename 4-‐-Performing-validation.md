@@ -27,7 +27,7 @@ The [git graph](https://github.com/CCTC-team/redcap_cypress/wiki/4.1-%E2%80%90-g
 
 ### Undertaking the process
 
-In order to update REDCap to a new version from the current validated version (v12) to the target version (v13), the process is as follows:
+In order to update REDCap from the current validated version (v12) to the new target version (v13), the process is as follows:
 
 1. User M updates the board to set the project cards to an initial state for the new version. This will run via a script and will:
     - reopen every project card (issue) 
