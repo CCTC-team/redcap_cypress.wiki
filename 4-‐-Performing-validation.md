@@ -57,7 +57,7 @@ In order to update REDCap from the current validated version (v12) to the new ta
 1. User R will review scripts in the `Pre review` bucket. In order for a reviewer to gain access to scripts, the feature writer will need to commit and push their changes to the appropriate branch. The reviewer should make their own decisions on the level of review they perform. Test scripts need to addressed on a case-by-case basis. A feature review will result in a happy or failed path:
     - _happy path_ - if User R is satisfied (based on the criteria defined in the Pre review part of the card), User R will: 
         - update the Pre review checkboxes and run the test script 
-        - assuming the script passes, the card is moved to the `Tests pass` bucket 
+        - assuming the script passes, the card is moved to the `Tests pass` bucket. Details of how to run tests and to document their output is beyond the scope of this wiki. Please refer to the main [redcap_cypress](https://github.com/aldefouw/redcap_cypress/wiki) repository for details 
         - if the script fails, the feature moves to the failed path
         - in the event of an exception i.e. the test doesn't fully pass or there is some dissatisfaction with the script, the feature can still be processed on the happy path if the reviewer deems that appropriate. **Any exceptions must be documented on the project card**
     - _failed path_ - if User R is dissatisfied with the test script or finds that it doesn't pass and decides it needs further work, User R will:
