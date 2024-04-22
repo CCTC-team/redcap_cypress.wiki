@@ -1,6 +1,6 @@
 The project should refer to any documentation related to the change process within the Quality system for REDCap. Change logs are available for every version of REDCap.
 
-At the very least, the project team will review the change logs for ALL versions between the last validated version and the new, target version. An assessment of the version updates will be made. This should follow the procedures defined in a change request process as appropriate. All features will be given one of 4 statuses;
+At the very least, the project team will review the change logs for ALL versions between the last validated version and the new, target version. An assessment of the version updates will be made. This should follow the procedures defined in a change request process as appropriate. All features will be given one of 4 statuses:
 
 - unchanged - the feature has not changed since last validation
 - new - the feature is new to the current target version
