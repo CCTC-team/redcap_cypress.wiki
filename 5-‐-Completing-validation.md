@@ -1,6 +1,6 @@
 ## Reporting the outcome
 
-User M is then responsible for producing the appropriate documentation. This is automated - check the /CCTC-team/gh-val repository for details of how to do this. The automated process will make the following checks and report accordingly;
+User M is then responsible for producing the appropriate documentation. This is automated - check the /CCTC-team/gh-val repository for details of how to do this. The automated process will make the following checks and report accordingly:
 
 - check urls in the project cards point to the main branch
 - make sure that the main branch is up-to-date
