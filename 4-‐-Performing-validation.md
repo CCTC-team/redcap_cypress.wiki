@@ -1,6 +1,6 @@
 ## Overview
 
-This example will demonstrate the process of taking the latest validated version (v12) to the target version v13. It includes updating the test scripts and managing the project board and shows how new features are added and existing features are revised in git. It does not contain detailed information about how to use git. Refer to the References section for further information.
+This example will demonstrate the process of taking the latest validated version v12 to the target version v13. It includes updating the test scripts and managing the project board and shows how new features are added and existing features are revised in git. It does not contain detailed information about how to use git. Refer to the References section for further information.
 
 ## The process
 
@@ -23,7 +23,7 @@ The [git graph](https://github.com/CCTC-team/redcap_cypress/wiki/4.1-%E2%80%90-g
 
 1. v11 has been worked on in the past and has been validated
 1. v12 is the current live version - this has also been validated
-1. v13 is the target new version
+1. v13 is the targeted new version
 
 ### Undertaking the process
 
