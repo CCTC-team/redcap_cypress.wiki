@@ -5,4 +5,8 @@ To create an image of the diagrams, Mermaid's [client tools](https://github.com/
 1. install [node](https://nodejs.org/en/download)
 1. install Mermaid's client tools at the command line or in powershell with `npm install -g @mermaid-js/mermaid-cli`
 1. clone the wiki
-1. to create a png file of the diagram called output.png, run `mmdc -i sequencediagram.md -o output.png -t dark -b transparent` from path of the md file
+1. to create a svg file of the diagram called output.svg, run 
+
+`mmdc -i sequencediagram.md -o output.svg -t dark -b transparent` 
+
+from the folder containing the md file. Using an svg is preferable as you can zoom in without losing detail.
