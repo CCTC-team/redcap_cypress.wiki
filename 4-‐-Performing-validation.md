@@ -56,12 +56,12 @@ In order to update REDCap to a new version from the current validated version (v
         - once work on the new feature begins, move the card to the `Scripting in progress` bucket
         - once changes are complete and the developer is satisfied they have fulfilled the feature requirements, they will move the card to the `Pre review` bucket
 1. User R will review scripts in the `Pre review` bucket. In order for a reviewer to gain access to scripts, the feature writer will need to commit and push their changes to the appropriate branch. The reviewer should make their own decisions on the level of review they perform. Test scripts need to addressed on a case-by-case basis. A feature review will result in a happy or failed path:
-    - _happy path_ - if User R is satisfied (based on the criteria defined in the Pre review part of the card), User R will 
+    - _happy path_ - if User R is satisfied (based on the criteria defined in the Pre review part of the card), User R will: 
         - update the Pre review checkboxes and run the test script 
         - assuming the script passes, the card is moved to the `Tests pass` bucket 
         - if the script fails, the feature moves to the failed path
         - in the event of an exception i.e. the test doesn't fully pass or there is some dissatisfaction with the script, the feature can still be processed on the happy path if the reviewer deems that appropriate. **Any exceptions must be documented on the project card**
-    - _failed path_ - if User R is dissatisfied with the test script or finds that it doesn't pass and decides it needs further work, User R will
+    - _failed path_ - if User R is dissatisfied with the test script or finds that it doesn't pass and decides it needs further work, User R will:
         - include details about the failure by creating a comment on the project card. Any assignee will automatically receive a notification. Specific users can also be notified using @ e.g. `@rmh54`. See the References page and github docs for information on writing in github, including the use of slash commands. **Important! Communication about features should be undertaken solely within github. Do not use emails or Teams unless a copy of the content is added to the board. The best solution is to keep all communications within github and with the appropriate feature card**
         - move the card back to the `Scripting in progress` bucket
         - the assigned user should then respond appropriately. The discussion and changes to code continue until the user and reviewer are satisfied, at which point the card is moved to the `Pre review` bucket and User R follows the usual review process, but this time the card will follow the happy path
