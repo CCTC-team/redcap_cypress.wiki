@@ -9,3 +9,9 @@ Some useful links below.
 [Slash commands](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-slash-commands)
 
 [Writing in github](https://docs.github.com/en/get-started/writing-on-github)
+
+[Mermaid Diagramming](https://mermaid.js.org/)
+
+[Mermaid - git graph](https://mermaid.js.org/syntax/gitgraph.html)
+
+[Mermaid - sequence diagram](https://mermaid.js.org/syntax/sequenceDiagram.html)
