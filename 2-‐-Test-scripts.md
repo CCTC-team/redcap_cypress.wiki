@@ -8,7 +8,7 @@ A repo can have an unlimited number of branches. Each branch contains a set of c
 
 There is more on how the branches are managed in later pages of this wiki.
 
-Tests are written using a Gherkin syntax and using the [cucumber-js](https://cucumber.io/docs/installation/javascript/) framework. 
+Tests are written using a [Gherkin](https://cucumber.io/docs/gherkin/reference/) syntax and using the [cucumber-js](https://cucumber.io/docs/installation/javascript/) framework. 
 
 ### Anatomy of a test script
 
