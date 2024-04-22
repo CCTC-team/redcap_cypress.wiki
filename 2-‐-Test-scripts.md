@@ -70,6 +70,6 @@ Feature: ...
         ...
 ```
 
-In order for automated documentation to work, the above format must followed. For reporting purposes, the script will split the user spec from the functional spec.
+In order for automated documentation to work, the above format must be followed. For reporting purposes, the script will split the user spec from the functional spec.
 
 Note that the number of dashes (-) after the hash (#) that delimits the user spec can be any number as long as there's at least 3. The dashes should be immediately followed by a line break.
