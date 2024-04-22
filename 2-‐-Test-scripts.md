@@ -12,7 +12,7 @@ There is more on how the branches are managed in later pages of this wiki.
 
 ***
 
-It is important that test scripts follow a formal convention. For our purposes, primarily to simplify the documentation and help automate its creation, user specs and functional specs are included together in their respective feature file. The feature file (test script) should look something like the below;
+It is important that test scripts follow a formal convention. For our purposes, primarily to simplify the documentation and help automate its creation, user specs and functional specs are included together in their respective feature file. The feature file (test script) should look something like the below:
 
 ```
 Feature: Data Import - Data Collection and Storage
