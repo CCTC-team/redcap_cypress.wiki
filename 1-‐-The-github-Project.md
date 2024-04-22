@@ -13,15 +13,15 @@ The REDCap project board (CCTC-team/projects/REDCap) manages everything related 
 | Post review  | The test script is under review by someone other than the test author. The checklist items must be reviewed before moving to finalisation  |
 | Reviewed and complete  | The test script has been reviewed and all check list items are complete. Any exceptions are clearly documented  |
 
-As features progress, they transition across the board. In the above table, they transition downwards from an initial 'To do' state, to the final 'Reviewed and complete' state.
+As features progress, they transition across the board. In the above table, they transition downwards from an initial 'To do' state to the final 'Reviewed and complete' state.
 
-Features are represented by project cards. A card will reside in only one of the buckets at any one time; the bucket represents the current state of the feature represented by the card.
+Features are represented by project cards. A card will reside in only one bucket at any one time. The bucket represents the current state of the feature represented by the card.
 
 ### Project card
 
 ***
 
-Each card represents a feature. A card is created as an Issue within its appropriate repository.
+Each card represents a feature. A card is created as an Issue within its appropriate repository. For REDCap, this is the same repository as this wiki i.e. CCTC-team/redcap_cypress.
 
 A card contains the following parts;
 
@@ -45,6 +45,6 @@ Post review:
 
 - labels - these are used to tag a card, e.g. as a 'core feature', or with a specific REDCap version
 - assignee - the responsible individual managing the feature
-- comments - any number of comments can be added to a card. This should be used as the primary mechanism for discussing features, raising problems with implementation etc. Github includes built in mechanism for targeting comments to other issues, users, specific chunks of code via permalinks etc. Refer to the References section or github docs for further information
+- comments - any number of comments can be added to a card. This should be used as the primary mechanism for discussing features, raising problems with implementation etc. Github includes built in mechanisms for targeting comments to other issues, users, specific chunks of code via permalinks etc. Refer to the References section or github docs for further information
 - timeline items - these are automatically added by github to keep a history of revisions
 
