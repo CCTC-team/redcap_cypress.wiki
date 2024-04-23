@@ -37,7 +37,7 @@ In order to update REDCap from the current validated version (v12) to the new ta
 1. features that have been removed will be deleted from the board
 1. unchanged features will be moved to the `Pre review` bucket
 1. changed or new features will be picked up by the respective user - either on a card by card basis, at which point they will add themselves as an assignee, or centrally where cards will be apportioned in advance and cards given the appropriate assignee
-1. user A creates a branch from the main branch called 'v13 user A' (note that branch names can be anything but must follow a convention). Creating a branch from the last main version will include all the feature scripts from the previously completed v12 testing
+1. user A creates a branch from the 'redcap_val' branch called 'v13 user A' (note that branch names can be anything but must follow a convention). Creating a branch from the last 'redcap_val' version will include all the feature scripts from the previously completed v12 testing
 1. at the same time, user B creates a branch called 'v13 user B' in the same way User A did. As many branches as needed can be created
 1. users will act depending on the review status of the card:
     1. _where an existing feature has been changed_, each user will:
@@ -50,7 +50,7 @@ In order to update REDCap from the current validated version (v12) to the new ta
         - create a new card from the appropriate issue template
         - create a new test script in the appropriate location using the template from above
         - add the necessary labels i.e. a version label and include themselves as assignee
-        - update the project card details by including the url to the new feature using `Feature link:` (note: at this point, the url will include the users branch and not main. The initial empty feature may need to be checked in to acquire the url although it is easy to work it out without doing this) and provide a `Brief description`
+        - update the project card details by including the url to the new feature using `Feature link:` (note: at this point, the url will include the users branch and not 'redcap_val'. The initial empty feature may need to be checked in to acquire the url although it is easy to work it out without doing this) and provide a `Brief description`
         - new cards should automatically be placed in the `To do` bucket
         - once work on the new feature begins, move the card to the `Scripting in progress` bucket
         - once changes are complete and the developer is satisfied they have fulfilled the feature requirements, they will move the card to the `Pre review` bucket
@@ -79,11 +79,11 @@ In order to update REDCap from the current validated version (v12) to the new ta
     - move the project card back across the board to the appropriate bucket - if a test script is failing it is moved to `Scripting in progress`. If there is another issue with the card that does not require a change to the test script, it is moved to `Pre review`
     - the assigned user should then address the comments and the card restarts its progress across the board
 1. Once cards have successfully passed post review, they can be moved into the `Reviewed and complete` bucket. User M will:
-    - Liaise with the feature writer to ensure the branch on which the feature has been developed is checked in. If the branch is considered complete, User M will request the feature writer make a pull request to the main branch if not already done. For best practices for working with git refer to [git best practices](https://github.com/CCTC-team/redcap_cypress/wiki/4.1-%E2%80%90-git-strategy#git-best-practices)
-    - Review the pull request for the user's branch in order to merge the content into the main branch
+    - Liaise with the feature writer to ensure the branch on which the feature has been developed is checked in. If the branch is considered complete, User M will request the feature writer make a pull request to the 'redcap_val' branch if not already done. For best practices for working with git refer to [git best practices](https://github.com/CCTC-team/redcap_cypress/wiki/4.1-%E2%80%90-git-strategy#git-best-practices)
+    - Review the pull request for the user's branch in order to merge the content into the 'redcap_val' branch
     - Close the issue. The issue will then remain closed until the next version of REDCap is being validated, at which point it will be reopened as described in this process
      
-User M is responsible for ensuring that all code changes are committed and merged to the main branch. 
+User M is responsible for ensuring that all code changes are committed and merged to the 'redcap_val' branch. 
 
 Once all feature writers have completed their tasks and the revised feature cards are in the `Reviewed and complete` bucket, all removed features have had their cards deleted and all unchanged features have their cards moved back to the `Reviewed and complete` bucket, the validation is considered complete.
 
