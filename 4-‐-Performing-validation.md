@@ -89,6 +89,6 @@ Once all feature writers have completed their tasks and the revised feature card
 
 See the [sequence diagram](https://github.com/CCTC-team/redcap_cypress/wiki/4.2-%E2%80%90-Sequence-diagram-of-process) of the above process
 
-### TODO: Syncing with source repository
+### Syncing with source repository
 
-TODO: Mintoo look into this. Basically we need a process to follow when Adam's original repo updates. There needs to a be a review of the changes and any changes to the feature that could invalidate our tests (or any changes at all??) means we would need to rerun the tests i.e. move the card(s) back to the pre review stage
+As this repository is forked, any changes from the original repository can be synced with the content of this one. However, as we are using the 'redcap_val' branch which is local to this repository, any syncing will not affect the code or status of issues on our project board. 
