@@ -48,7 +48,10 @@ Post review:
 - comments - any number of comments can be added to a card. This should be used as the primary mechanism for discussing features, raising problems with implementation etc. Github includes built in mechanisms for targeting comments to other issues, users, specific chunks of code via permalinks etc. Refer to the References section or github docs for further information
 - timeline items - these are automatically added by github to keep a history of revisions
 
-Creating Project Cards
+### Creating Project Cards
+
+***
+
 Project or Issue cards are created from 'Issues' tab inside redcap_cypress repository.
 1. Create a new issue by clicking on the button 'New issue', select the issue template 'REDCap Feature'
 2. Add a title and enter Brief description. Do not change any headings in the description. 
