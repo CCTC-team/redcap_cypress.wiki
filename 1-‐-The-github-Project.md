@@ -56,8 +56,8 @@ Project or Issue cards are created from 'Issues' tab inside redcap_cypress repos
 3. Assign to Projects - select 'REDCap Validation'
 4. Assign labels accordingly:
 
-	a. Core feature
-	b. Non-core feature
-	c. Gherkin
-	d. Automated
-	e. Manual
+ - Core feature
+ - Non-core feature
+ - Gherkin
+ - Automated
+ - Manual
