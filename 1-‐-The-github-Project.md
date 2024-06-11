@@ -54,7 +54,8 @@ Project or Issue cards are created from 'Issues' tab inside redcap_cypress repos
 1. Create a new issue by clicking on the button 'New issue', select the issue template 'REDCap Feature'
 2. Add a title and enter Brief description. Do not change any headings in the description. 
 3. Assign to Projects - select 'REDCap Validation'
-4. Assign labels accordingly
+4. Assign labels accordingly:
+
 	a. Core feature
 	b. Non-core feature
 	c. Gherkin
