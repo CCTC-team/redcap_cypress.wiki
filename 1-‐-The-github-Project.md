@@ -50,7 +50,7 @@ Post review:
 
 Creating Project Cards:
 
-Project or Issue cards are created from 'Issues' tab inside redcap_cypress repository.
+  Project or Issue cards are created from 'Issues' tab inside redcap_cypress repository.
 1. Create a new issue by clicking on the button 'New issue', select the issue template 'REDCap Feature'
 2. Add a title and enter brief description. Do not change any headings in the description. 
 3. Assign to Projects - select 'REDCap Validation'
