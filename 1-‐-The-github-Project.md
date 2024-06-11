@@ -62,15 +62,15 @@ Project or Issue cards are created from 'Issues' tab inside redcap_cypress repos
      - Automated
      - Manual
 
-Moving Issue Cards across Github Dashboard:
+Moving Project Cards across Github Dashboard:
 
-1. The validation manager will create issue cards for all features with Brief description, link to empty User spec and empty feature file, in 'To do' list.
-2. Developer will move this issue card from 'To do' bucket to 'Scripting in progress' bucket. Add User spec, feature file and the links in the issue card (of developer branch)
+1. The validation manager will create project cards for all features with Brief description, link to empty User spec and empty feature file, in 'To do' list.
+2. Developer will move this project card from 'To do' bucket to 'Scripting in progress' bucket. Add User spec, feature file and the links in the project card (of developer branch)
 3. Once completed, tag reviewer and write a comment 'Completed' e.g. @mintoo: Completed.
-4. Reviewer will be notified and can review the script. Reviewer moves the issue card from 'Scripting in progress' bucket to 'Pre review' bucket. The reviewer writes the comments in the issue card, tags the developer with comment 'Review Completed' .i.e. @Tan: Review Completed.
-5. Developer moves the issue card from 'Pre review' bucket to 'Scripting in progress' bucket. Developer changes the code if needed and responds in the comments.
+4. Reviewer will be notified and can review the script. Reviewer moves the project card from 'Scripting in progress' bucket to 'Pre review' bucket. The reviewer writes the comments in the project card, tags the developer with comment 'Review Completed' .i.e. @Tan: Review Completed.
+5. Developer moves the project card from 'Pre review' bucket to 'Scripting in progress' bucket. Developer changes the code if needed and responds in the comments.
 6. Repeat steps 3-5 until code review is completed successfully .i.e. Review is completed with no changes suggested from the reviewer.
-7. Reviewer runs the code and once passed (or partly passed and there are details of why an exception is permitted), ticks the checkbox in the Pre review section of the issue card, puts a comment 'Pre Review Completed' and moves the issue card to 'Test pass' bucket.
-8. Reviewer checks the script against the checklist in Post review section of the issue card and if satisfied, checks the checklist and moves it into the 'Reviewed and complete' bucket. If not satisfied, tags the developer with comments giving reasons. Developer moves the issue card to 'Scripting in progress' bucket if required and the script follows the process of Pre-review, Test Pass and Post- Review until it finally moves to 'Reviewed and complete' bucket. If no changes are required, developer writes a comment giving appropriate reasons.
+7. Reviewer runs the code and once passed (or partly passed and there are details of why an exception is permitted), ticks the checkbox in the Pre review section of the project card, puts a comment 'Pre Review Completed' and moves the project card to 'Test pass' bucket.
+8. Reviewer checks the script against the checklist in Post review section of the project card and if satisfied, checks the checklist and moves it into the 'Reviewed and complete' bucket. If not satisfied, tags the developer with comments giving reasons. Developer moves the issue card to 'Scripting in progress' bucket if required and the script follows the process of Pre-review, Test Pass and Post- Review until it finally moves to 'Reviewed and complete' bucket. If no changes are required, developer writes a comment giving appropriate reasons.
 9. The validation manager merges the feature file and User spec to redval_val branch.
 
