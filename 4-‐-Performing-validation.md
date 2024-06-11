@@ -45,6 +45,7 @@ In order to update REDCap from the current validated version (v12) to the new ta
         - review the pre and post review checkboxes to ensure they are reset to blank
         - update the board, moving their assigned card to the `Scripting in progress` bucket
         - make any necessary updates to the test script
+        - update the project card details by including the url to the feature using Feature link: (note: the url will include the users branch and not 'redcap_val'.
         - once changes are complete and the developer is satisfied that they have fulfilled the feature requirements with a passing test, they will move the card to the `Pre review` bucket
     1. _where a new feature has been identified_, each user will:
         - create a new card from the appropriate issue template
