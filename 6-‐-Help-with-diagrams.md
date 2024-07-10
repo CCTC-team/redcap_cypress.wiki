@@ -11,4 +11,4 @@ To create an image of the diagrams, Mermaid's [client tools](https://github.com/
 
 from the folder containing the md file. Using an svg is preferable as you can zoom in without losing detail.
 
-1. open the generated output.svg file with a browser and zoom in an out as required
+Open the generated output.svg file with a browser and zoom in an out as required
